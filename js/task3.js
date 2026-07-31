@@ -19,3 +19,9 @@ do {
 } while (current <= maxNumber);
 
 console.log(sum);
+
+for (let i = minNumber; i <= maxNumber; i++) {
+  sum += i;
+}
+
+console.log(sum);
