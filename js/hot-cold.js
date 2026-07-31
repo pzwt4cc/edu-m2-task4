@@ -1,7 +1,7 @@
 const hiddenNum = Math.floor(Math.random() * 20) + 1;
 
 while (true) {
-  const inputNum = Number(prompt('Enter your number (1 - 20):'));
+  const inputNum = prompt('Enter your number (1 - 20):');
 
   if (inputNum === null) {
     alert('Game Over');
@@ -10,7 +10,7 @@ while (true) {
 
   const userNum = Number(inputNum);
 
-  if (isNaN(userNum)) {
+  if (isNaN(userNum) || inputNum === '') {
     alert('Please enter Number!');
     continue;
   }
@@ -18,5 +18,13 @@ while (true) {
   if (userNum === hiddenNum) {
     alert('You Win!');
     break;
+  }
+
+  const difference = Math.abs(userNum - hiddenNum);
+
+  if (difference <= 3) {
+    alert('Hot!');
+  } else {
+    alert('Cold!');
   }
 }
