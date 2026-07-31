@@ -5,11 +5,17 @@ const minNumber = Math.min(number1, number2);
 const maxNumber = Math.max(number1, number2);
 
 let sum = 0;
-
 let current = minNumber;
+
 while (current <= maxNumber) {
   sum += current;
   current++;
 }
+console.log(sum);
+
+do {
+  sum += current;
+  current++;
+} while (current <= maxNumber);
 
 console.log(sum);
